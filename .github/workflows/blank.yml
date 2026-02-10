@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <title>Fabiktan & Geta - Oficjalna Strona</title>
+    <style>
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; background-color: #121212; color: white; text-align: center; margin: 0; }
+        
+        /* Sekcja Fabiktana - Fioletowa */
+        header { background: linear-gradient(135deg, #6a11cb, #2575fc); padding: 60px; }
+        
+        .container { background-color: #4b0082; padding: 40px 20px; border-bottom: 5px solid #2e004f; }
+        
+        /* Karty gier */
+        .game-card { background: #ffffff; color: #333; border-radius: 15px; padding: 20px; margin: 20px auto; width: 80%; max-width: 500px; box-shadow: 0 10px 20px rgba(0,0,0,0.3); transition: 0.3s; }
+        .game-card:hover { transform: translateY(-5px); box-shadow: 0 15px 30px rgba(0,0,0,0.5); }
+        
+        /* Przyciski */
+        .btn { background-color: #9370db; color: white; padding: 12px 25px; text-decoration: none; border-radius: 50px; display: inline-block; margin-top: 10px; font-weight: bold; text-transform: uppercase; }
+        .btn:hover { background-color: #7b68ee; }
+
+        /* Sekcja Geta - Jasno Zielona */
+        .geta-section { background-color: #90ee90; color: #1d1d1d; padding: 60px 20px; }
+        .btn-geta { background-color: #008000; color: white; padding: 12px 25px; text-decoration: none; border-radius: 50px; display: inline-block; margin-top: 10px; font-weight: bold; }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>FABIKTAN</h1>
+    <p>Minecraft & Gry w Notatniku (.bat)</p>
+</header>
+
+<div class="container">
+    <h2>🎮 MOJE GRY W NOTATNIKU</h2>
+    <p>Pobierz moje autorskie gry bezpośrednio z itch.io!</p>
+    
+    <div class="game-card">
+        <h3>Clicker .bat</h3>
+        <p>Sprawdź swoją szybkość w czystym kodzie!</p>
+        <a href="https://fabiktan.itch.io" class="btn">Zagraj na itch.io</a>
+    </div>
+
+    <div class="game-card">
+        <h3>Quiz o Minecrafcie</h3>
+        <p>Prawdziwe wyzwanie dla fanów kwadratów.</p>
+        <a href="https://fabiktan.itch.io" class="btn">Zagraj na itch.io</a>
+    </div>
+
+    <div class="game-card">
+        <h3>Survival Notatnik</h3>
+        <p>Przetrwaj noc w tekstowej przygodzie.</p>
+        <a href="https://fabiktan.itch.io" class="btn">Zagraj na itch.io</a>
+    </div>
+</div>
+
+<div class="geta-section">
+    <h2>🟢 EKIPA: GETA</h2>
+    <p>Współpracuję z moimi kuzynami! Tworzymy razem zgraną, rodzinną ekipę.</p>
+    <p>Sprawdź ich kanał, aby zobaczyć nasze wspólne akcje!</p>
+    <a href="https://www.youtube.com" class="btn-geta">Zobacz kanał GETA</a>
+</div>
+
+<footer style="padding: 20px; font-size: 0.8em; color: #888;">
+    &copy; 2024 Fabiktan. Strona stworzona z myślą o społeczności YouTube.
+</footer>
+
+</body>
+</html>
